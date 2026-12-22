@@ -1,0 +1,16 @@
+# Sample CODEOWNERS for testing. The last matching pattern wins.
+#
+# @sahil121-12 is the repo owner. @SECOND_USER must be replaced with a second
+# GitHub account that is a collaborator with write access. A PR author cannot
+# approve their own PR, so the test needs an owner who is NOT the author.
+
+*                                    @sahil121-12
+
+/frontend/                           @sahil121-12
+
+/core-api/services/permissions.py    @SECOND_USER
+/core-api/routers/                   @SECOND_USER
+/environment/prod-accounts.json      @SECOND_USER
+/terraform/                          @SECOND_USER
+/.github/workflows/                  @SECOND_USER
+/.github/CODEOWNERS                  @SECOND_USER
