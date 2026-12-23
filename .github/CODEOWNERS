@@ -1,6 +1,6 @@
 # Sample CODEOWNERS for testing. The last matching pattern wins.
 #
-# @sahil121-12 is the repo owner. @tusharguptattn is the second account and must
+# @sahil121-12 is the repo owner. @karanbisht-workspace is the second account and must
 # be a collaborator with write access. A PR author cannot approve their own PR,
 # so the test needs an owner who is NOT the author.
 
@@ -8,9 +8,9 @@
 
 /frontend/                           @sahil121-12
 
-/core-api/services/permissions.py    @tusharguptattn
-/core-api/routers/                   @tusharguptattn
-/environment/prod-accounts.json      @tusharguptattn
-/terraform/                          @tusharguptattn
-/.github/workflows/                  @tusharguptattn
-/.github/CODEOWNERS                  @tusharguptattn
+/core-api/services/permissions.py    @karanbisht-workspace
+/core-api/routers/                   @karanbisht-workspace
+/environment/prod-accounts.json      @karanbisht-workspace
+/terraform/                          @karanbisht-workspace
+/.github/workflows/                  @karanbisht-workspace
+/.github/CODEOWNERS                  @karanbisht-workspace
